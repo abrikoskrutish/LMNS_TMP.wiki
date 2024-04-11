@@ -4,7 +4,7 @@
 
 [Рожкова Елизавета](https://github.com/abrikoskrutish)
 
-Уваров Никита
+[Уваров Никита](https://github.com/Niktus28)
 
 Факов Станислав
 
