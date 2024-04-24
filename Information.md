@@ -1,6 +1,6 @@
 # Проект по дисциплине технологии программирования
 ## Участники:
-[Барканов Матвей](https://github.com/Eliotfc)
+[Барканов Матвей](https://github.com/Eliot1111)
 
 [Рожкова Елизавета](https://github.com/abrikoskrutish)
 
