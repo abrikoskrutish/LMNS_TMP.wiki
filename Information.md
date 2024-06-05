@@ -32,7 +32,7 @@
 
 
 ## Репозиторий
-![image](https://github.com/abrikoskrutish/TMP_TMP/assets/146589649/5db87322-999b-4a46-ab21-e1484691ac91)
+![image](https://github.com/abrikoskrutish/LMNS_TMP/assets/146589649/51174155-288f-47a8-8182-2ed64f10da55)
 main - последняя версия полностью рабочего проекта
 
 current - последняя версия проекта
