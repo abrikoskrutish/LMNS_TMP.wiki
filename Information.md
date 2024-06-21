@@ -58,12 +58,12 @@ action with server - разработка взаимодействия клие�
 
 docs - документация
 
-## TestCase Рожкова
+## Тестирование Рожкова
 ![image](https://github.com/abrikoskrutish/LMNS_TMP/assets/146589649/203e9079-03b2-428f-99d1-4b7d0c7210ba)
 ![image](https://github.com/abrikoskrutish/LMNS_TMP/assets/146589649/9499b922-01c9-426e-b3a2-54c3f8ca7442)
 
 
-## Тестирование
+## Тестирование Барканов
 ![image](https://github.com/abrikoskrutish/LMNS_TMP/assets/146589649/05fff062-3b05-4db0-ae2b-7c382366dc32)
 ![image](https://github.com/abrikoskrutish/LMNS_TMP/assets/146589649/2cd1e9d4-fb7e-44b4-8692-d49a28de16bb)
 ![image](https://github.com/abrikoskrutish/LMNS_TMP/assets/146589649/5292a0e7-285e-40c2-9a2d-6aca6752c2b3)
